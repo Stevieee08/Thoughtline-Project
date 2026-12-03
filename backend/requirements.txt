@@ -1,0 +1,14 @@
+Flask==3.1.*
+Flask-SQLAlchemy==3.1.*
+Flask-Migrate==4.*
+Flask-CORS==5.*
+Flask-Limiter==3.*
+PyMySQL==1.1.*
+cryptography
+pydantic==2.*
+PyJWT==2.*
+python-dotenv
+google-genai
+pytest
+pytest-cov
+ruff
